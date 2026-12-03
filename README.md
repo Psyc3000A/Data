@@ -1,14 +1,19 @@
 ---
 layout: default
 ---
-# Data repo: Main Page
+# Main Page: Fall-Winter2026 repo
+Psyc3000A Fall-Winter2026 repo
+[Go to the Main GitHub repo](https://github.com/Psyc3000A/Fall-Winter2026)
+
+# Example: New Markdown Page
+To test Markdown for Web content
+[Example: Markdown page](https://psyc3000a.github.io/Fall-Winter2026/MT1)
+
+
+# Data repo: Main Page (current page)
 
 Datasets, supporting files, and resources for PSYC 3000.
 [Data Repo](https://github.com/Psyc3000A/Data)
-
-# Main Page: Fall-Winter2026 coding repo
-Psyc3000A Fall-Winter2026 repo
-[Go to the Main GitHub repo](https://github.com/Psyc3000A/Fall-Winter2026)
 
 ## Student Statistics Lab
 
@@ -16,4 +21,7 @@ Psyc3000A Fall-Winter2026 repo
 [Open the Statistics Lab](https://qcbm-spyss.share.connect.posit.cloud/)
 
 ### Backup App
+[Open the Backup App](https://ahmadsohrabi1-spyss.share.connect.posit.cloud/)
+
+### Backup App (not updated)
 [Open the Backup App](https://cognitivescience-psyc3000.hf.space/)
